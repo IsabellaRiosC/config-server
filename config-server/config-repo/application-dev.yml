@@ -1,0 +1,10 @@
+﻿logging:
+  level:
+    root: INFO
+    org.springframework.web: INFO
+    org.springframework.cloud: INFO
+
+management:
+  endpoint:
+    health:
+      show-details: always

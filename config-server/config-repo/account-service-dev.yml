@@ -1,0 +1,26 @@
+﻿server:
+  port: 7003
+
+spring:
+  application:
+    name: account-service
+  data:
+    mongodb:
+      uri: mongodb://localhost:27019/account_db
+  redis:
+    host: localhost
+    port: ${REDIS_PORT}
+  kafka:
+    bootstrap-servers: localhost:29092
+    schema-registry-url: localhost:8081
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
